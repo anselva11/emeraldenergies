@@ -6,6 +6,7 @@ import { FEATURED_PRODUCTS } from "@/data/products";
 import { PRODUCT_CATEGORIES } from "@/data/categories";
 import ProductCard from "@/components/ProductCard";
 import IndustriesSpotlight from "@/components/IndustriesSpotlight";
+import PartnerMarquee from "@/components/PartnerMarquee";
 
 export default function HomePage() {
   const topSegments = BUSINESS_SEGMENTS.slice(0, 2);
@@ -385,7 +386,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. CORPORATE CALL TO ACTION */}
+      {/* 7. GLOBAL SUPPLY & MANUFACTURING PARTNERSHIPS (MARQUEE) */}
+      <PartnerMarquee />
+
+      {/* 8. CORPORATE CALL TO ACTION */}
       <section className="py-20 sm:py-24 bg-[#075B4B] text-white bg-architectural-grid">
         <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-10">
           <div className="max-w-2xl border-l-2 border-[#DDF2E8] pl-6">
